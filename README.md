@@ -235,3 +235,6 @@ pip install fastapi uvicorn python-dotenv python-jose passlib[bcrypt] python-mul
 fast api could not be ::
 
 python -m pip install --upgrade fastapi uvicorn
+
+.\venv\Scripts\Activate
+python -m uvicorn main:app --reload

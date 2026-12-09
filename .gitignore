@@ -1,15 +1,17 @@
-# Python
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
 venv/
+node_modules/
 __pycache__/
 *.pyc
-.env
 
-# Node
-node_modules/
+# Build files
 dist/
 
-# VS Code
-.vscode/
-
-# Logs
-*.log
+# Uploaded documents
+backend/uploads/
+backend/verify_files/
